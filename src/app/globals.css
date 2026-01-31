@@ -248,7 +248,8 @@ button:hover {
 }
 
 .app_brand_name {
-  font-family: "The Silver Editorial", serif;
+  /* font-family: "The Silver Editorial", serif; */
+  font-family: "ThunderMed", sans-serif;
 }
 
 ::-webkit-scrollbar {

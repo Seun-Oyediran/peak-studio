@@ -10,7 +10,8 @@ import Lenis from "lenis";
 import { easing } from "maath";
 
 export const textures = [
-  "https://cdn.cosmos.so/1cb13fd9-744a-46fe-95a3-4f724bce166c?format=jpeg",
+  "/media/image.png",
+  // "https://cdn.cosmos.so/1cb13fd9-744a-46fe-95a3-4f724bce166c?format=jpeg",
   "https://cdn.cosmos.so/7a4e7d35-5183-427a-ac17-f9030b7a14dc?format=jpeg",
   "https://cdn.cosmos.so/f98c7a9b-7a91-46a1-b24a-2c692bb80213?format=jpeg",
   "https://cdn.cosmos.so/f327392c-311f-4f6a-a8d0-65d97da9c74c?format=jpeg",
@@ -125,12 +126,11 @@ export function Experience() {
     const handleScroll = (data: Lenis) => {
       const singleSection = 1 / (10 - 1);
       const rawProgress = data.progress / singleSection;
+
       const progress = Math.round((rawProgress + Number.EPSILON) * 1e14) / 1e14;
 
       const currentIndex = Math.max(Math.ceil(progress - 1), 0);
       const nextIndex = currentIndex + 1;
-
-      console.log(currentIndex, nextIndex, progress);
 
       materialRef.current.uniforms.uProgress.value = progress;
       backMaterialRef.current.uniforms.uProgress.value = progress;

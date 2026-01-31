@@ -10,28 +10,32 @@ export function Header() {
   return (
     <Fragment>
       {isLoaded && (
-        <div className="fixed top-6 left-0 right-0 flex justify-between items-start z-9 px-5">
-          <div className="flex flex-col">
-            <p className="text-base tracking-[-0.56%] leading-[1.25rem] font-medium text-black overflow-hidden">
-              <SlideInSpan>Radling Collection</SlideInSpan>
-            </p>
-            <p className="text-base tracking-[-0.56%] leading-[1.25rem] font-medium text-black overflow-hidden">
-              <SlideInSpan delay={1.6}>Vancouver, Canada</SlideInSpan>
+        <div className="fixed top-6 left-0 right-0 flex justify-between items-start z-9 px-6">
+          <div className="flex flex-col flex-1">
+            <p className="text-xs tracking-[-0.0056em] leading-[0.875rem] text-[#0B0B0B] overflow-hidden">
+              <SlideInSpan>Radling Collection - Vancouver, Canada</SlideInSpan>
             </p>
           </div>
-          <p className="text-lg tracking-[-0.56%] leading-[1.25rem] font-medium text-black overflow-hidden">
-            <SlideInSpan>Peak Studios</SlideInSpan>
-          </p>
-          <div className="flex items-center gap-4">
+          <div className="flex-1 flex justify-center gap-1">
+            <p className="text-xs tracking-[-0.56%] leading-[0.75rem] font-bold text-black overflow-hidden">
+              <SlideInSpan>PEAK STUDIOS</SlideInSpan>
+            </p>
+
+            <div className="bg-[#A3A3A3] w-[1px]"></div>
+            <p className="text-xs tracking-[-0.56%] leading-[0.75rem] font-bold text-[#A3A3A3] overflow-hidden">
+              <SlideInSpan>milan</SlideInSpan>
+            </p>
+          </div>
+          <div className="flex flex-col items-end flex-1">
             <a href="#">
-              <p className="text-base tracking-[-0.56%] leading-[1.25rem] font-medium text-black overflow-hidden">
-                <SlideInSpan>About</SlideInSpan>
+              <p className="text-xs tracking-[-0.0056em] leading-[0.875rem] text-black overflow-hidden">
+                <SlideInSpan className="underline">MAIL</SlideInSpan>
               </p>
             </a>
 
             <a href="#">
-              <p className="text-base tracking-[-0.56%] leading-[1.25rem] font-medium text-black overflow-hidden">
-                <SlideInSpan>Mail</SlideInSpan>
+              <p className="text-xs tracking-[-0.0056em] leading-[0.875rem] text-black overflow-hidden">
+                <SlideInSpan>ABOUT</SlideInSpan>
               </p>
             </a>
           </div>

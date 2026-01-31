@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import { NuqsAdapter } from "nuqs/adapters/next/app";
 import "./globals.css";
 import "../../public/fonts/stylesheet.css";
+import "../../public/fonts/thunder/stylesheet.css";
 import { Layout } from "@/components/shared/layout";
 
 const inter = Inter({
